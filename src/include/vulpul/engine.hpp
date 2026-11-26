@@ -1,6 +1,0 @@
-#ifndef VULPULENGINE_LIBRARY_H
-#define VULPULENGINE_LIBRARY_H
-
-void hello();
-
-#endif // VULPULENGINE_LIBRARY_H
