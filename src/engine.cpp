@@ -1,7 +1,5 @@
-#include "include/vulpul/engine.hpp"
+#include "vulpul/engine.hpp"
 
-#include <iostream>
-
-void hello() {
-    std::cout << "Hello, World!" << std::endl;
+namespace vulpul {
+    void init() {}
 }
