@@ -5,10 +5,18 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+include(FetchContent)
+fetchcontent_declare(GLFW GIT_REPOSITORY https://github.com/glfw/glfw.git) #GIT_TAG X.X)
+FetchContent_MakeAvailable(GLFW)
+
+find_package(Vulkan REQUIRED)
+
 add_library(VulpulEngine STATIC
         src/engine.cpp
 )
 add_library(Vulpul::Engine ALIAS VulpulEngine)
+
+target_link_libraries(VulpulEngine PUBLIC glfw Vulkan::Vulkan)
 
 target_include_directories(VulpulEngine
         PUBLIC
