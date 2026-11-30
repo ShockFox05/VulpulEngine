@@ -4,7 +4,7 @@ A modular 2D and 3D game engine (currently in EARLY development).
 > This repository is in its initial set-up phase. The core engine is actively being developed.
 
 > [!TIP]  
-> **VulpulEngine** is built alongside [**VulpulStudio**](https://github.com/ShockFox05/VulpulStudio). It is recommended to develop applications using VulpulStudio, however it is not required.
+> **VulpulEngine** is built alongside [**VulpulStudio**](https://github.com/ShockFox05/VulpulStudio). It is recommended to develop applications using VulpulStudio, however it is not required.  
 > https://github.com/ShockFox05/VulpulStudio
 
 ## Planned Features 
