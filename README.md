@@ -10,9 +10,6 @@ A modular 2D and 3D game engine (currently in EARLY development).
 ## Planned Features 
 * **2D & 3D Support:** Separate 2D and 3D sub-engines built on a VulpulEngine Standard, keeping development familiar across all dimensions.(2.5D TBD)
 * **Unified Bounds:** Shared core systems, math, and abstractions across all targets.
-* **3D Architectural Styles/Presets:** Voxel, Freeform Mesh, Heightmap Terrain + Freeform Props, Smooth Voxels, and Snap-Piece* (actively being developed)
-* **2.5D Architectural Styles/Presets:** Tile-Based 3D(DOOM), TBD
-* **2D Architectural Styles/Presets:** Tile Grid, Continuous 2D Space, TBD
 
 ## Building
 ### Prerequisites
